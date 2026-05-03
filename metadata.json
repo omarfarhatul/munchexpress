@@ -1,0 +1,12 @@
+{
+  "name": "MunchExpress",
+  "description": "A high-performance, multi-vendor food delivery and e-commerce platform.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "delivery",
+    "ecommerce",
+    "real-time-tracking"
+  ]
+}
